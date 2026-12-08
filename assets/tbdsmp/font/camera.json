@@ -1,0 +1,31 @@
+{
+    "providers": [
+        {
+            "type": "bitmap",
+            "file": "tbdsmp:font/camera/fade.png",
+            "ascent": 297,
+            "height": 600,
+            "chars": [
+                "\ue000"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "tbdsmp:font/camera/letterbox_top.png",
+            "ascent": 10,
+            "height": 32,
+            "chars": [
+                "\ue001"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "tbdsmp:font/camera/letterbox_bottom.png",
+            "ascent": -33,
+            "height": 32,
+            "chars": [
+                "\ue002"
+            ]
+        }
+    ]
+}
