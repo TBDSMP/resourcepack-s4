@@ -9,7 +9,23 @@
     "intro.countdown.music": {
         "sounds": [
             {
-                "name": "tbdsmp:intro/adventures_lullaby"
+                "name": "tbdsmp:intro/adventures_lullaby",
+                "stream": true
+            }
+        ]
+    },
+    "intro.cutscene.music": {
+        "sounds": [
+            {
+                "name": "tbdsmp:intro/behold_epic_tbd",
+                "stream": true
+            }
+        ]
+    },
+    "yeah": {
+        "sounds": [
+            {
+                "name": "tbdsmp:generic/yeah"
             }
         ]
     }
