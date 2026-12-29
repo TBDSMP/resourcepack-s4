@@ -172,6 +172,9 @@
 			"rotation": [35, -145, 0],
 			"translation": [0, 4.25, 0]
 		},
+		"head": {
+			"translation": [0, 14.25, 0]
+		},
 		"fixed": {
 			"rotation": [-90, 0, 0],
 			"translation": [0, 0, -15],
