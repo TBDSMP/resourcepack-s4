@@ -2,10 +2,10 @@
 	"format_version": "26.3",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"1": "statue_pedestal",
-		"2": "daniel_statue",
-		"3": "rock",
-		"particle": "daniel_statue"
+		"1": "tbdsmp:item/minifigures/statue_pedestal",
+		"2": "tbdsmp:item/minifigures/daniel_statue",
+		"3": "tbdsmp:item/minifigures/rock",
+		"particle": "tbdsmp:item/minifigures/daniel_statue"
 	},
 	"elements": [
 		{
