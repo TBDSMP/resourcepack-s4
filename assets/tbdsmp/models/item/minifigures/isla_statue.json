@@ -393,6 +393,10 @@
 			"translation": [0.75, 6.25, 0],
 			"scale": [0.7, 0.7, 0.7]
 		},
+		"ground": {
+			"translation": [0, 6.25, 0],
+			"scale": [0.75, 0.75, 0.75]
+		},
 		"gui": {
 			"rotation": [35, -145, 0],
 			"translation": [0, 1.5, 0],
