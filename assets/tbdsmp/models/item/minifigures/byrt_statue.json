@@ -164,6 +164,10 @@
 			"translation": [0.5, 5.25, 0],
 			"scale": [0.7, 0.7, 0.7]
 		},
+		"ground": {
+			"translation": [0, 5.25, 0],
+			"scale": [0.75, 0.75, 0.75]
+		},
 		"gui": {
 			"rotation": [35, -145, 0],
 			"translation": [0, 4.25, 0]
